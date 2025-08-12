@@ -37,7 +37,7 @@ export default {
     const TARGET_URL = (env.TARGET_URL || "").trim();
 
     // 只支援 GET，其他方法直接拒絕
-    if (request.method === "HEAD" || request.method !== "GET") {
+    if (request.method !== "HEAD" && request.method !== "GET") {
       return new Response("Method Not Allowed", { status: 405 });
     }
 
