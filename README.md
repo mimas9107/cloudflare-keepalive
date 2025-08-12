@@ -97,7 +97,7 @@ export default {
 
 ### 3. 部署指令
 ```bash
-npx wrangler deploy
+npx wrangler deploy --env-file .env
 
 ```
 
