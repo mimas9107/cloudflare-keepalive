@@ -96,9 +96,23 @@ export default {
 ```
 
 ### 3. 部署指令
-```bash
-npx wrangler deploy --env-file .env
 
+#### * 這只是方便在本地端開發使用: *
+```bash
+
+npx wrangler deploy --env-file .env
+```
+
+佈署完或是佈署前先下此指令把環境變數上傳, 
+例如這邊是 TARGET_URL=****************************這邊貼上要上傳的環境變數,
+```bash
+X:\Project\cloudflare-keepalive>wrangler secret put TARGET_URL
+
+ ⛅️ wrangler 4.28.1
+───────────────────
+√ Enter a secret value: ... ***************************************  
+🌀 Creating the secret for the Worker "cloudflare-keepalive"
+✨ Success! Uploaded secret TARGET_URL
 ```
 
 ### 4. 使用
