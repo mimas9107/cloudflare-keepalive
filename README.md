@@ -1,3 +1,13 @@
+---
+name:          "README.md"
+description:   "專案說明文件"
+created_date:  "2026/06/18 10:00:00"
+modified_date: "2026/06/18 10:00:00"
+project_version: "1.0.0"
+document_version: "1.0.0"
+agent_sign: ['mimas9107', 'gemini cli/gemini-2.0-flash-exp']
+---
+
 # Cloudflare Worker KeepAlive
 
 本專案為一個 Cloudflare Worker 範例，用於定時「Ping」指定的目標 URL，確保目標服務維持活躍。  
